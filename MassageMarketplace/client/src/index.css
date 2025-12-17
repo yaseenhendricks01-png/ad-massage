@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap');
+
+:root {
+  /* Base Colors */
+  --background: 40 30% 96%;
+  --foreground: 20 14.3% 24.1%;
+  
+  /* Sage Colors */
+  --sage-light: 177 19% 72%;
+  --sage: 178 12% 55%;
+  --sage-dark: 180 15% 41%;
+  
+  /* Beige Colors */
+  --beige-light: 40 100% 97%;
+  --beige: 40 30% 93%;
+  --beige-dark: 39 32% 86%;
+  
+  /* Sky Blue Colors */
+  --skyblue-light: 207 45% 87%;
+  --skyblue: 206 36% 75%;
+  --skyblue-dark: 210 36% 61%;
+  
+  /* UI Colors */
+  --muted: 60 4.8% 95.9%;
+  --muted-foreground: 25 5.3% 44.7%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 20 14.3% 24.1%;
+  --card: 0 0% 100%;
+  --card-foreground: 20 14.3% 24.1%;
+  --border: 20 5.9% 90%;
+  --input: 20 5.9% 90%;
+  --primary: 178 12% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 40 30% 93%;
+  --secondary-foreground: 24 9.8% 10%;
+  --accent: 178 12% 55%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 60 9.1% 97.8%;
+  --ring: 178 12% 55%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: 240 10% 3.9%;
+  --foreground: 0 0% 98%;
+  --muted: 240 3.7% 15.9%;
+  --muted-foreground: 240 5% 64.9%;
+  --popover: 240 10% 3.9%;
+  --popover-foreground: 0 0% 98%;
+  --card: 240 10% 3.9%;
+  --card-foreground: 0 0% 98%;
+  --border: 240 3.7% 15.9%;
+  --input: 240 3.7% 15.9%;
+  --primary: 178 12% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 240 3.7% 15.9%;
+  --secondary-foreground: 0 0% 98%;
+  --accent: 178 12% 55%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 98%;
+  --ring: 240 4.9% 83.9%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-beige-light text-gray-800 font-sans;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  .font-sans {
+    font-family: 'Raleway', sans-serif;
+  }
+
+  .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .bg-beige-light {
+    background-color: hsl(var(--beige-light));
+  }
+
+  .bg-beige {
+    background-color: hsl(var(--beige));
+  }
+
+  .bg-beige-dark {
+    background-color: hsl(var(--beige-dark));
+  }
+
+  .bg-sage-light {
+    background-color: hsl(var(--sage-light));
+  }
+
+  .bg-sage {
+    background-color: hsl(var(--sage));
+  }
+
+  .bg-sage-dark {
+    background-color: hsl(var(--sage-dark));
+  }
+
+  .text-sage {
+    color: hsl(var(--sage));
+  }
+
+  .text-sage-dark {
+    color: hsl(var(--sage-dark));
+  }
+
+  .hover\:bg-sage-dark:hover {
+    background-color: hsl(var(--sage-dark));
+  }
+
+  .hover\:text-sage-dark:hover {
+    color: hsl(var(--sage-dark));
+  }
+  
+  .fade-in {
+    animation: fadeIn 0.8s ease-in;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}

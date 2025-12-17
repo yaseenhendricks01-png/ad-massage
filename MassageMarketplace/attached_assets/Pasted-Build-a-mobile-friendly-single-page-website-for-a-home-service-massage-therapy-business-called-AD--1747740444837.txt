@@ -1,0 +1,64 @@
+Build a mobile-friendly, single-page website for a home-service massage therapy business called "AD Massuese", owned by Aatiqah Daniels, based in Cape Town, South Africa.
+
+The site must reflect a calming, relaxing theme (think soft neutral colours like beige, white, and light blues or greens). It should feel warm, friendly, and professional. Use clear typography and plenty of white space.
+
+Page sections should include:
+
+1. Hero Section
+Business Name: AD Massuese
+
+Tagline: "Relax. Rejuvenate. Right at Home."
+
+Background image or soft gradient, with a call-to-action button: “Book Now on WhatsApp”
+
+Button link: https://wa.me/27846361368
+
+2. About Section
+Intro text:
+Take a break from the hustle and treat yourself to a moment of pure relaxation and tranquility. Feeling tired, stressed, or in pain? Reward yourself with an affordable self-care session—all in the comfort of your own home!
+
+Highlight that it's a convenient mobile service—Aatiqah brings all equipment needed.
+
+Booking: Please schedule your session at least 3 days in advance.
+
+Call-out fee: R150
+
+Note: Clients must provide their own towels.
+
+3. Services Section
+Divide the section into Women’s Services and Men’s Services (tabbed or side-by-side on desktop, stacked on mobile).
+
+Women’s Services:
+Facial (1 hr) – R230
+Includes: Deep tissue cleanse, Deep tissue massage, Remove fine hairs, Exfoliate face, Light massage, Head massage, Tint & thread brows (Optional)
+
+Upper Body:
+
+Back, neck & head (45 min) – R200
+
+Back, neck & exfoliate (45 min) – R230
+
+Back, neck, head, exfoliate & hot stones (1 hr) – R260
+
+Lower Body:
+
+Legs & foot massage (45 min) – R200
+
+Full feet treatment (1 hr 20 min) – R250
+Includes: Exfoliate the foot, Push cuticles back, Scrub heels, Buff toenails, Oil care, Toenail cutting (including ingrown nails), Massage
+
+Full Body Massage (1 hr 30 min) – R450
+Head, facial, neck, back, arms, hands, legs & feet
+(Optional: Hot stones or back scrub)
+
+Men’s Services:
+Facial (1 hr) – R230
+Includes: Deep tissue cleanse, Deep tissue massage, Remove fine hairs, Exfoliate face, Light massage, Head massage, Beard treatment: Oil treatment, Wash, Trim
+
+Full Feet Treatment (1 hr 20 min) – R250
+Same as women's detailed description.
+
+4. Contact Section
+WhatsApp link: https://wa.me/27846361368
+
+Text: To book an appointment, please message me on WhatsApp at least 3 days in advance.
